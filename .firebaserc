@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "bible-quizz-69cd3"
+  },
+  "targets": {
+    "bible-quizz-69cd3": {
+      "hosting": {
+        "myapp": [
+          "poulraju-nakka"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
